@@ -177,19 +177,17 @@ El detalle de cada módulo se encuentra en el README de su repositorio.
 
 ## Estado actual del proyecto
 
-El proyecto se encuentra actualmente en **Fase 2 – Desarrollo Proyecto APT**.
+El proyecto se encuentra en **Fase 3 – Presentación final del Proyecto APT**.
 
-Durante esta fase se está trabajando principalmente en:
+Como resultado, PittySoft cuenta con tres módulos funcionales (POS, SAP-lite y Kuentas) integrados en un entorno de validación, respaldados por **173 SPEC** y **más de 2.300 pruebas automatizadas**.
 
-- Desarrollo y validación de funcionalidades.
-- Pruebas de los módulos POS, SAP-lite y Kuentas.
-- Ajustes derivados de la retroalimentación de los usuarios.
-- Integraciones con servicios externos.
-- Documentación técnica y funcional.
-- Seguimiento del Plan de Trabajo.
-- Preparación progresiva de la integración de PittySoft.
+En esta fase se entregan:
 
-El proyecto aún se encuentra en desarrollo, por lo que algunas funcionalidades pueden encontrarse en estado de prototipo, validación o pendientes de integración.
+- La presentación final del proyecto, que incluye el video de demostración de los tres módulos.
+- El informe final del Proyecto APT, con la factibilidad económica y la declaración de uso de inteligencia artificial.
+- Los diarios de reflexión de cada integrante.
+
+Algunas funcionalidades continúan en validación con los usuarios o pendientes de integraciones externas, las que se detallan en el informe final.
 
 ---
 
@@ -203,6 +201,9 @@ El proyecto aún se encuentra en desarrollo, por lo que algunas funcionalidades 
 │   ├── Evidencias Grupales/        Guías, informe final y planillas de evaluación
 │   ├── Evidencias Individuales/    Diarios de reflexión de cada integrante
 │   └── Evidencias Proyecto/        Documentación, evidencias del sistema, videos y presentación
+├── Fase 3/
+│   ├── Evidencias Grupales/        Presentación final del proyecto y planilla de evaluación
+│   └── Evidencias Individuales/    Diarios de reflexión de cada integrante
 └── README.md
 ```
 
